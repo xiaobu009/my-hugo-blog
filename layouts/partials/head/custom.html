@@ -1,3 +1,19 @@
+{{- /* ===== Google 统计 + AdSense（仅线上生产环境输出，本地 hugo server 不加载） ===== */ -}}
+{{ if hugo.IsProduction }}
+{{ $gaID := "G-TNQ1BKVC2E" }}
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ $gaID }}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', '{{ $gaID }}');
+</script>
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9708421558145743" crossorigin="anonymous"></script>
+{{ end }}
+
+{{- /* ===== 文章结构化数据（中级05 SEO） ===== */ -}}
 {{ if .IsPage }}
 {{ $schema := dict
   "@context" "https://schema.org"
