@@ -6,6 +6,7 @@ draft: false
 description: "在 Oracle ARM 实例上安装最新版 3X-UI，配置 VLESS + Reality 节点。详解 Oracle 安全列表与 iptables 两道锁、Cloudflare 灰云解析、证书申请和订阅设置，附 5 个常见坑的解决办法。"
 keywords: ["3X-UI", "3x-ui 安装", "Oracle Cloud", "Reality", "VLESS Reality", "Oracle ARM", "iptables", "甲骨文云"]
 url: "oracle-3x-ui-reality"
+image: images/oracle-3x-ui-reality-thumbnail-2.webp
 categories:
   - VPS
 tags:
@@ -16,6 +17,8 @@ tags:
 series: ["Oracle VPS"]
 series_order: 7
 ---
+
+{{< youtube i3nYnbZvmYw >}}
 
 安全列表里 80 端口开了，域名也解析好了，一点申请证书——失败。再试一次，还是失败。
 
