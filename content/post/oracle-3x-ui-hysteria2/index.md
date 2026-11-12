@@ -6,6 +6,7 @@ draft: false
 description: "在 Oracle VPS 的 3X-UI 上同时建两个 Hysteria2 入站节点：一个走 UDP 443 直连，一个走 5193 加 20000-30000 端口跳跃，附 Oracle 安全列表、iptables 设置和 v2rayN、v2rayNG、Shadowrocket 客户端配置。"
 keywords: ["3X-UI", "Hysteria2", "端口跳跃", "Oracle VPS", "iptables", "v2rayN", "Shadowrocket"]
 url: "oracle-3x-ui-hysteria2"
+image: images/oracle-3x-ui-hysteria2-thumbnail-2.webp
 categories:
   - VPS
 tags:
@@ -17,7 +18,7 @@ series: ["Oracle VPS"]
 series_order: 8
 ---
 
-<!-- 完整访问地址：https://smallstep.one/oracle-3x-ui-hysteria2/ -->
+{{< youtube cK9JCUamu4Q >}}
 
 ## 做完这篇你能得到什么
 
