@@ -19,7 +19,7 @@ series: ["AWS VPS"]
 series_order: 1
 ---
 
-<!-- 完整访问地址：https://smallstep.one/aws-free-tier-2026-guide/ -->
+{{< youtube GUOR-fr8HuI >}}
 
 ## 规则修改后的亚马逊云注册
 
