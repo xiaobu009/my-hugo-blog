@@ -6,7 +6,7 @@ draft: false
 description: "AWS 现在有两个注册入口：新入口用邮箱登录、大多数人不用绑卡，但区域按地址锁死；传统入口要绑卡和验证手机，区域可以自选。这篇讲清两者的区别、怎么选，以及两种入口的完整注册步骤和注意事项。"
 keywords: ["AWS注册教程", "AWS注册", "AWS新入口", "AWS传统入口", "AWS免绑卡", "AWS Builder ID", "AWS Free Tier"]
 url: "aws-registration-guide"
-image : 
+image : images/aws-registration-guide-thumbnail.webp
 categories:
   - VPS
 tags:
