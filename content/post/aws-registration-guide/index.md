@@ -17,7 +17,7 @@ series: ["AWS VPS"]
 series_order: 2
 ---
 
-<!-- 完整访问地址：https://smallstep.one/aws-registration-guide/ -->
+{{<youtube B_G60FDfVQY>}}
 
 ## 做完这篇你能得到什么
 
