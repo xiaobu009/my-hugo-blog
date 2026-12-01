@@ -2,7 +2,7 @@
 title: "AWS 200 美元额度怎么拿满：新入口 / 传统入口任务实操与避坑清单（2026 实测）"
 date: 2026-12-01
 lastmod: 2026-12-01
-draft: ture
+draft: true
 description: "AWS 免费额度写的是 200 美元，注册只到账 100 美元，剩下 100 美元要做 5 个任务。新入口和传统入口账户都能照做，附额度查询和资源清理清单。"
 keywords: ["AWS 200美元额度", "AWS免费额度", "AWS任务", "AWS新入口", "AWS Free Tier credits", "Explore AWS", "AWS额度到账", "AWS避免扣费"]
 url: "aws-free-credits-guide"
