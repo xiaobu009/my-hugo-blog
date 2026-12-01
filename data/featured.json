@@ -1,10 +1,12 @@
 {
-  "limit": 5,
+  "limit": 7,
   "posts": [
-    "google-vpn-traffic-sharing",
-    "google-pixel-vpn",
-    "eskimo",
-    "namesilo-domain-transfer-to-spaceship",
-    "talkatone"
+    "oracle-registration-guide",
+    "oracle-arm-instance-guide",  
+    "aws-free-tier-2026-guide",
+    "aws-registration-guide",
+    "oracle-3x-ui-reality", 
+    "oracle-3x-ui-hysteria2",   
+    "google-pixel-vpn"
   ]
 }
