@@ -11,7 +11,7 @@ categories:
   - VPS
 tags:
   - Oracle
-  - VPS
+  - 免费VPS
   - 免费云服务器
 series: ["VPS 白嫖实战"]
 series_order: 0

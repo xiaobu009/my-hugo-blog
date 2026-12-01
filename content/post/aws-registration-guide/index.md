@@ -280,9 +280,9 @@ AWS提供了，**通行密钥或安全密钥**，**身份验证器应用程序**
 
 ## 系列导航
 
-- 上一篇：[AWS 免费套餐改了！2026 新规全解析](https://smallstep.one/aws-free-tier-2026-guide/)
-- 下一篇：[AWS 200 美元额度怎么拿满：任务实操与避坑清单](https://smallstep.one/aws-free-credits-guide/)
-- 返回系列目录：AWS VPS 系列（即将发布）
+- 上一篇：[AWS 免费套餐改了！2026 新规全解析](/aws-free-tier-2026-guide/)
+- 下一篇：[AWS 200 美元额度怎么拿满：任务实操与避坑清单](/aws-free-credits-guide/)
+- 返回系列目录：[AWS VPS 系列](/tags/aws/)
 
 ------
 

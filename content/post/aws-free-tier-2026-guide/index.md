@@ -343,8 +343,8 @@ A：如果你更在意长期稳定，而不是一直找免费资源，可以看�
 
 ## 系列导航
 
-- 下一篇：[AWS 注册教程 2026：新入口免绑卡 vs 传统入口自选区域，两种注册方式全流程](https://smallstep.one/aws-registration-guide/)
-- 返回系列目录：AWS VPS 系列（即将发布）
+- 下一篇：[AWS 注册教程 2026：新入口免绑卡 vs 传统入口自选区域，两种注册方式全流程](/aws-registration-guide/)
+- 返回系列目录：[AWS VPS 系列](/tags/aws/)
 
 ------
 
