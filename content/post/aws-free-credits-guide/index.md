@@ -268,7 +268,7 @@ AWS 会在额度剩 50%、25%、10% 时，以及免费期还剩 15 天、7 天�
 ## 系列导航
 
 - 上一篇：[AWS 注册教程：新入口 vs 传统入口](/aws-registration-guide/)
-- 下一篇：AWS Lightsail 开机教程：选套餐、开防火墙、绑静态 IP（即将发布）
+- 下一篇：[创建 AWS Lightsail / EC2 实例 ：选套餐、开防火墙、绑静态 IP、查余额、删实例、换IP （2026 实测）](/aws-lightsail-setup)
 - 返回系列目录：[AWS VPS 系列](/tags/aws/)
 
 ------
